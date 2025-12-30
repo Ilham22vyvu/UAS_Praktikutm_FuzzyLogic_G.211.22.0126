@@ -1,0 +1,1 @@
+# UAS_Praktikutm_FuzzyLogic_G.211.22.0126
